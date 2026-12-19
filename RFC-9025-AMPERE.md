@@ -1,5 +1,9 @@
 # RFC 9025 — Adapter Margin Pruning & Economic Reboot Enforcement (AMPERE)
 
+![Strip 1: Router restarts every afternoon](comics/rfc-9025-ampere-strip-1.png)
+
+*Strip 1. The customer, the manager, a 1.5 A brick, and a cupboard that was never discussed in the meeting.*
+
 **Category:** Informational / Satire  
 **Status:** Running Warm  
 **Author:** ISP Procurement & Customer Care Joint Committee  
@@ -305,14 +309,6 @@ The following excuses are provided for use in tickets, on calls, and in the mont
 8. We have checked the backend. The backend is green. We cannot see the cupboard.
 9. This is a known limitation. It is not a known fix. Those are different documents.
 10. The customer is welcome to purchase a Business plan, which includes a second adapter, which is not in stock.
-
----
-
-## Appendix B — Comic Script
-
-![Strip 1: Router restarts every afternoon](comics/rfc-9025-ampere-strip-1.png)
-
-*Strip 1. The customer, the manager, a 1.5 A brick, and a cupboard that was never discussed in the meeting.*
 
 ---
 
