@@ -310,7 +310,9 @@ The following excuses are provided for use in tickets, on calls, and in the mont
 
 ## Appendix B — Comic Script
 
-*[PENDING. To be issued by the author. Do not publish this RFC with this placeholder in place.]*
+![Strip 1: Router restarts every afternoon](comics/rfc-9025-ampere-strip-1.png)
+
+*Strip 1. The customer, the manager, a 1.5 A brick, and a cupboard that was never discussed in the meeting.*
 
 ---
 
