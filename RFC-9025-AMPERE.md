@@ -2,7 +2,7 @@
 
 ![Strip 1: Router restarts every afternoon](comics/rfc-9025-ampere-strip-1.png)
 
-*Strip 1. The customer, the manager, a 1.5 A brick, and a cupboard that was never discussed in the meeting.*
+*Strip 1. The customer, the manager, a 1.5 A brick, and a closet that was never discussed in the meeting.*
 
 **Category:** Informational / Satire  
 **Status:** Running Warm  
