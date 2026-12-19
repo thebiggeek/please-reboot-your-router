@@ -70,6 +70,16 @@ commentary, and collective therapeutic processing by network engineers.
 
 ---
 
+# Infrastructure & Physical Layer Frameworks
+
+| RFC      | Title                                                                              | Description                                   |
+| -------- | ---------------------------------------------------------------------------------- | --------------------------------------------- |
+| RFC 9023 | Tunnel Overlay Routing Through Unnecessary Recursive Encapsulation (TORTURE)       | NAT until nothing works                       |
+| RFC 9024 | Fibre Infrastructure Destruction & Subscriber Disconnection Protocol (FIDS-DP)     | New connection, existing one gone             |
+| RFC 9025 | Adapter Margin Pruning & Economic Reboot Enforcement (AMPERE)                      | Adapter cut, reboots added                    |
+
+---
+
 # Upcoming RFCs
 
 The following documents are currently in drafting phase and scheduled for staged publication.
