@@ -1,5 +1,7 @@
 # RFC 9026 — Bottle-Organised Termination & Adhesive Lashing (BOTAL)
 
+*BOTAL always delivers. Jahan ISP, wahan Botal.*
+
 **Category:** Informational / Satire  
 **Status:** Sealed With Tape  
 **Author:** ISP Field Operations & Procurement Joint Committee  
