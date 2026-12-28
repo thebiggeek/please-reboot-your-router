@@ -1,4 +1,4 @@
-# RFC 9026 — Improvised Splice Enclosure Architecture (ISEA)
+# RFC 9026 — Bottle-Organised Termination & Adhesive Lashing (BOTAL)
 
 **Category:** Informational / Satire  
 **Status:** Sealed With Tape  
@@ -20,11 +20,11 @@ No operator, manufacturer, product, beverage, or individual is identified in thi
 
 ## Abstract
 
-This document defines the Improvised Splice Enclosure Architecture (ISEA), a field practice in which a fibre splice is protected by whatever container is nearest to hand, most commonly an empty beverage bottle, and secured to a railing with adhesive tape.
+This document defines the Bottle-Organised Termination & Adhesive Lashing (BOTAL), a field practice in which a fibre splice is protected by whatever container is nearest to hand, most commonly an empty beverage bottle, and secured to a railing with adhesive tape.
 
-ISEA was developed after a field team attended a rooftop fibre fault without a splice enclosure, splice tray, or heat-shrink sleeve in its kit. The team adapted. The adaptation is documented here, because the Committee has been asked by the public to document it and would rather document it than fix it.
+BOTAL was developed after a field team attended a rooftop fibre fault without a splice enclosure, splice tray, or heat-shrink sleeve in its kit. The team adapted. The adaptation is documented here, because the Committee has been asked by the public to document it and would rather document it than fix it.
 
-Under ISEA:
+Under BOTAL:
 
 - The splice is protected by a bottle.
 - The bottle is secured by tape.
@@ -46,16 +46,16 @@ The rooftop in question had none of these. The team had a bottle, a green cap, t
 ## 2. Terminology
 
 **Splice Enclosure**
-A sealed container that holds a fibre splice at a safe bend radius and keeps out water and light. Under ISEA, it is an aspiration.
+A sealed container that holds a fibre splice at a safe bend radius and keeps out water and light. Under BOTAL, it is an aspiration.
 
 **Improvised Enclosure**
 Any container that is not a splice enclosure but can be made to hold a splice. A bottle qualifies. A shoebox qualifies. A customer's cupboard has been submitted and is under review.
 
 **Bend Radius**
-The smallest radius a fibre can be curved to without damage. Going past it increases loss or breaks the fibre outright. Under ISEA, a bend is a "shape."
+The smallest radius a fibre can be curved to without damage. Going past it increases loss or breaks the fibre outright. Under BOTAL, a bend is a "shape."
 
 **Splice Loss**
-The light lost at a joint, measured in dB. Under ISEA, it is "whatever the link says."
+The light lost at a joint, measured in dB. Under BOTAL, it is "whatever the link says."
 
 **Tape Retention**
 The degree to which an enclosure stays on a railing after a monsoon. Measured in monsoons.
@@ -79,7 +79,7 @@ The label on a splice enclosure is its specification. A beverage label is not a 
 
 ## 4. Symptoms and Likely Causes
 
-Implementations SHOULD use the following table to route symptoms. ISEA treats the table as optional. Customers will find it useful. The Committee will find it a threat.
+Implementations SHOULD use the following table to route symptoms. BOTAL treats the table as optional. Customers will find it useful. The Committee will find it a threat.
 
 | Symptom | Likely Cause |
 |---|---|
@@ -89,7 +89,7 @@ Implementations SHOULD use the following table to route symptoms. ISEA treats th
 | Enclosure found on the ground after wind | Tape retention failure |
 | Link restored, then lost again next week | Splice not protected, fault closed anyway |
 
-ISEA defines the "Splice not protected" row as a feature. It means the fault was closed on time, which is the only measurement that appears in the dashboard.
+BOTAL defines the "Splice not protected" row as a feature. It means the fault was closed on time, which is the only measurement that appears in the dashboard.
 
 ---
 
@@ -185,7 +185,7 @@ Ticket closed. Link is up. Customer satisfaction survey sent. The survey asked, 
 
 ## 8. Compliance Requirements
 
-An ISP is considered ISEA compliant if:
+An ISP is considered BOTAL compliant if:
 
 - Splice enclosures are not in the field kit.
 - Improvised enclosures are described as "initiative."
@@ -199,9 +199,9 @@ An ISP is considered ISEA compliant if:
 
 ## 9. Relationship to Other RFCs
 
-ISEA builds upon and interoperates with:
+BOTAL builds upon and interoperates with:
 
-- RFC 9015 — JUGAAD: ISEA is JUGAAD applied to optical fibre. Temporary becomes permanent, and the permanent becomes a slide.
+- RFC 9015 — JUGAAD: BOTAL is JUGAAD applied to optical fibre. Temporary becomes permanent, and the permanent becomes a slide.
 - RFC 9002 — Reboot Resolution Protocol: SHOULD be invoked when the link drops, and the customer is asked to restart the router. The router is not the problem. The router is also not the splice. The router is simply the only device the customer can reach.
 - RFC 9013 — Backend Visibility Assurance Protocol: the backend shows the link as up, which it is, until the next rain.
 - RFC 9014 — Customer Knowledge Inversion Protocol: SHOULD be invoked when the customer asks what a bend radius is.

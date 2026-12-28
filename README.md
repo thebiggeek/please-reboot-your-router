@@ -77,7 +77,7 @@ commentary, and collective therapeutic processing by network engineers.
 | RFC 9023 | Tunnel Overlay Routing Through Unnecessary Recursive Encapsulation (TORTURE)       | NAT until nothing works                       |
 | RFC 9024 | Fibre Infrastructure Destruction & Subscriber Disconnection Protocol (FIDS-DP)     | New connection, existing one gone             |
 | RFC 9025 | Adapter Margin Pruning & Economic Reboot Enforcement (AMPERE)                      | Adapter cut, reboots added                    |
-| RFC 9026 | Improvised Splice Enclosure Architecture (ISEA)                                    | Splice protected by a bottle and tape         |
+| RFC 9026 | Bottle-Organised Termination & Adhesive Lashing (BOTAL)                                    | Splice protected by a bottle and tape         |
 
 ---
 
